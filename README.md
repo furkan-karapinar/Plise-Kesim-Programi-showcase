@@ -6,9 +6,9 @@
 ![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-MySQL-777BB4?logo=php&logoColor=white)
 
-[![Plise Kesim Programı tanıtım filminin kapağı](assets/kapak.png)](assets/tanitim.mp4)
+https://github.com/user-attachments/assets/daed99a6-d8fb-43a6-85b4-ff62bafe71d1
 
-▶ [Tanıtım filmini izle](assets/tanitim.mp4) (1 dk 25 sn, sesli) · [altyazı](assets/tanitim-altyazi.srt)
+Tanıtım filmi: 1 dk 25 sn, sesli · [filmi indir](assets/tanitim.mp4?raw=true) · [altyazı](assets/tanitim-altyazi.srt)
 
 **Durum:** Tamamlandı, son sürüm 1.9.7. Kaynak kodu kapalı, bu sayfa projeyi anlatıyor.
 

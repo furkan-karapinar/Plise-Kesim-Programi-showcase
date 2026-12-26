@@ -1,0 +1,100 @@
+﻿1
+00:00:00,350 --> 00:00:04,184
+Plise sineklik işi yapan bir firma, kesim ölçülerini Excel'de hesaplıyordu.
+
+2
+00:00:04,654 --> 00:00:09,110
+Bu hesabı bir programa çevirip, yurt içinde
+ve yurt dışında lisansla satmak istiyordu.
+
+3
+00:00:09,580 --> 00:00:12,326
+Excel dosyasını satmak, formülleri de vermek demekti.
+
+4
+00:00:12,796 --> 00:00:14,351
+İlk sürümü C# ile yazdım.
+
+5
+00:00:14,551 --> 00:00:16,520
+Excel'deki kesim hesabı programa geçti.
+
+6
+00:00:16,990 --> 00:00:20,979
+Lisans anahtarını, bilgisayarın parçalarından
+ürettiğim bir kimliğe bağladım.
+
+7
+00:00:21,449 --> 00:00:24,403
+Bu parçalardan biri değişirse, anahtar geçersiz oluyordu.
+
+8
+00:00:24,873 --> 00:00:27,515
+Program firmada ve yakın çevresinde kullanılıyordu.
+
+9
+00:00:27,715 --> 00:00:29,943
+Daha geniş satışa çıkarken bir sorun vardı.
+
+10
+00:00:30,413 --> 00:00:35,128
+C# programının içi kolayca açılıyor, lisans
+denetimi de formüller de ortaya çıkıyordu.
+
+11
+00:00:35,598 --> 00:00:38,966
+İçini açmak zorlaşsın diye, programı Electron ile yeniden yazdım.
+
+12
+00:00:39,166 --> 00:00:42,378
+En ve boy giriliyor, bütün kesim ölçüleri tek tabloda çıkıyor.
+
+13
+00:00:42,848 --> 00:00:46,268
+Arayüz güzelleşti, ama bu sürümün de içinin açılabildiğini gördüm.
+
+14
+00:00:46,738 --> 00:00:49,277
+Kullanıcıya verilen her programın içi açılabilir.
+
+15
+00:00:49,477 --> 00:00:52,367
+Bu yüzden lisans denetimini ve formülleri sunucuya taşıdım.
+
+16
+00:00:52,837 --> 00:00:55,428
+Program, formülleri API ile sunucudan alıyor.
+
+17
+00:00:55,628 --> 00:00:58,218
+Dosyaları açılsa bile, formüller içinden çıkmıyor.
+
+18
+00:00:58,688 --> 00:01:00,709
+Lisansı her açılışta sunucu denetliyor.
+
+19
+00:01:00,909 --> 00:01:03,759
+Bir bilgisayarda açılan anahtar, başkasında çalışmıyor.
+
+20
+00:01:04,229 --> 00:01:07,970
+Firmanın Excel'deki hesabı, lisansla satabileceği bir ürüne dönüştü.
+
+21
+00:01:08,440 --> 00:01:13,206
+Formül düzeltmek ya da yeni ürün eklemek için,
+herkese yeniden kurulum göndermek gerekmiyor.
+
+22
+00:01:13,676 --> 00:01:17,148
+Yeni sürümler ve duyurular da, kullanıcıya aynı sunucudan ulaşıyor.
+
+23
+00:01:17,618 --> 00:01:19,224
+Projeyi tek başıma geliştirdim.
+
+24
+00:01:19,694 --> 00:01:23,425
+Başka sorunları nasıl çözdüğümü GitHub'daki projelerimde görebilirsiniz.
+
